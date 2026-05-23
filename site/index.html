@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PC Tile & Marble — Italian Quality. Timeless Beauty.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --gold: #B8922A;
+    --gold-light: #D4AC4E;
+    --gold-pale: #F5E9CC;
+    --black: #0E0D0B;
+    --dark: #1A1915;
+    --mid: #2E2C27;
+    --cream: #FAF8F3;
+    --warm-white: #F7F5F0;
+    --text-muted: #7A7570;
+    --marble-dark: #1C1B18;
+    --italian-green: #2D6A3F;
+    --italian-red: #8B1E2E;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Lato', sans-serif;
+    background: var(--cream);
+    color: var(--black);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.25rem 4rem;
+    background: rgba(14,13,11,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(184,146,42,0.25);
+  }
+  .nav-logo {
+    font-family: 'Cinzel', serif;
+    color: var(--gold);
+    font-size: 1.1rem;
+    letter-spacing: 0.15em;
+    text-decoration: none;
+  }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+  .nav-links a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    transition: color 0.3s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta {
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    padding: 0.6rem 1.5rem;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: all 0.3s;
+  }
+  .nav-cta:hover { background: var(--gold); color: var(--black); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    background: var(--marble-dark);
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image:
+      radial-gradient(ellipse 80% 60% at 50% 40%, rgba(184,146,42,0.06) 0%, transparent 70%),
+      url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1800&q=80');
+    background-size: cover; background-position: center;
+    opacity: 0.35;
+  }
+  .hero-diamond {
+    width: 160px; height: 160px;
+    border: 2px solid var(--gold);
+    transform: rotate(45deg);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 2.5rem;
+    position: relative;
+    animation: fadein 1.2s ease both;
+  }
+  .hero-diamond::before {
+    content: '';
+    position: absolute; inset: 8px;
+    border: 1px solid rgba(184,146,42,0.4);
+  }
+  .hero-initials {
+    transform: rotate(-45deg);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3.5rem;
+    font-weight: 300;
+    color: #fff;
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+  .hero-initials span { color: var(--gold); }
+  .hero-content { position: relative; z-index: 1; animation: fadein 1.5s ease both; }
+  .hero-tag {
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.4em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 1.2rem;
+  }
+  .hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: clamp(2.8rem, 6vw, 5.5rem);
+    font-weight: 400;
+    color: #fff;
+    letter-spacing: 0.05em;
+    line-height: 1.05;
+    margin-bottom: 1rem;
+  }
+  .hero h1 span { color: var(--gold); }
+  .hero-sub {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem;
+    font-weight: 300;
+    font-style: italic;
+    color: rgba(255,255,255,0.6);
+    letter-spacing: 0.1em;
+    margin-bottom: 3rem;
+  }
+  .hero-divider {
+    display: flex; align-items: center; gap: 1rem;
+    justify-content: center; margin-bottom: 3rem;
+  }
+  .hero-divider-line { width: 80px; height: 1px; background: var(--gold); opacity: 0.5; }
+  .hero-divider-diamond {
+    width: 8px; height: 8px;
+    border: 1px solid var(--gold);
+    transform: rotate(45deg);
+  }
+  .hero-btns { display: flex; gap: 1.2rem; justify-content: center; flex-wrap: wrap; }
+  .btn-primary {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    padding: 1rem 2.5rem;
+    background: var(--gold);
+    color: var(--black);
+    text-decoration: none;
+    transition: all 0.3s;
+  }
+  .btn-primary:hover { background: var(--gold-light); }
+  .btn-outline {
+    display: inline-block;
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    padding: 1rem 2.5rem;
+    border: 1px solid rgba(255,255,255,0.4);
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    transition: all 0.3s;
+  }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+  .hero-scroll {
+    position: absolute; bottom: 2.5rem; left: 50%; transform: translateX(-50%);
+    display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+    color: rgba(255,255,255,0.35);
+    font-size: 0.6rem; letter-spacing: 0.3em; text-transform: uppercase;
+    animation: bounce 2s ease-in-out infinite;
+  }
+  .hero-scroll::after {
+    content: '';
+    width: 1px; height: 40px;
+    background: linear-gradient(to bottom, rgba(184,146,42,0.6), transparent);
+  }
+  .italian-flag {
+    display: flex; gap: 0; height: 4px; width: 60px; margin: 0 auto 2rem;
+  }
+  .italian-flag span { flex: 1; }
+  .flag-green { background: var(--italian-green); }
+  .flag-white { background: rgba(255,255,255,0.8); }
+  .flag-red { background: var(--italian-red); }
+
+  @keyframes fadein { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes bounce { 0%,100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(8px); } }
+
+  /* ── SECTION BASE ── */
+  section { padding: 7rem 2rem; }
+  .container { max-width: 1200px; margin: 0 auto; }
+  .section-header { text-align: center; margin-bottom: 4.5rem; }
+  .section-label {
+    font-family: 'Cinzel', serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.4em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    display: block;
+  }
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 300;
+    color: var(--black);
+    line-height: 1.15;
+    margin-bottom: 1.2rem;
+  }
+  .section-title em { font-style: italic; color: var(--gold); }
+  .section-divider {
+    display: flex; align-items: center; justify-content: center; gap: 0.8rem;
+    margin-top: 1.5rem;
+  }
+  .section-divider-line { width: 60px; height: 1px; background: var(--gold); opacity: 0.5; }
+  .section-divider-diamond { width: 6px; height: 6px; border: 1px solid var(--gold); transform: rotate(45deg); }
+
+  /* ── ABOUT ── */
+  .about { background: var(--warm-white); }
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+  .about-img-wrap { position: relative; }
+  .about-img {
+    width: 100%; aspect-ratio: 4/5;
+    object-fit: cover;
+    display: block;
+  }
+  .about-img-border {
+    position: absolute;
+    top: 20px; left: 20px; right: -20px; bottom: -20px;
+    border: 1px solid var(--gold);
+    opacity: 0.4;
+    pointer-events: none;
+  }
+  .about-text p {
+    font-size: 1rem;
+    line-height: 1.9;
+    color: #444;
+    margin-bottom: 1.5rem;
+    font-weight: 300;
+  }
+  .about-stat-row {
+    display: grid; grid-template-columns: repeat(3,1fr);
+    gap: 1.5rem; margin-top: 2.5rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid rgba(184,146,42,0.2);
+  }
+  .about-stat { text-align: center; }
+  .about-stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.8rem;
+    font-weight: 300;
+    color: var(--gold);
+    line-height: 1;
+  }
+  .about-stat-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-top: 0.4rem;
+  }
+
+  /* ── SERVICES ── */
+  .services { background: var(--cream); }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+  .service-card {
+    background: #fff;
+    border: 1px solid rgba(184,146,42,0.15);
+    padding: 2.5rem 2rem;
+    text-align: center;
+    transition: all 0.4s;
+    position: relative;
+    overflow: hidden;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute; bottom: 0; left: 0; right: 0; height: 2px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transition: transform 0.4s;
+  }
+  .service-card:hover { transform: translateY(-4px); box-shadow: 0 20px 50px rgba(0,0,0,0.08); }
+  .service-card:hover::before { transform: scaleX(1); }
+  .service-icon {
+    font-size: 2rem;
+    margin-bottom: 1.2rem;
+    display: block;
+  }
+  .service-card h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.15em;
+    color: var(--black);
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+  }
+  .service-card p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.75;
+    font-weight: 300;
+  }
+  .service-card ul {
+    list-style: none;
+    margin-top: 1rem;
+    text-align: left;
+  }
+  .service-card li {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    padding: 0.3rem 0;
+    padding-left: 1.2rem;
+    position: relative;
+  }
+  .service-card li::before {
+    content: '◆';
+    position: absolute; left: 0;
+    color: var(--gold);
+    font-size: 0.45rem;
+    top: 0.55rem;
+  }
+
+  /* ── GALLERY ── */
+  .gallery { background: var(--dark); padding: 7rem 2rem; }
+  .gallery .section-title { color: #fff; }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto;
+    gap: 1rem;
+  }
+  .gallery-item {
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+  }
+  .gallery-item.tall { grid-row: span 2; }
+  .gallery-item.wide { grid-column: span 2; }
+  .gallery-item img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+    min-height: 250px;
+  }
+  .gallery-item:hover img { transform: scale(1.04); }
+  .gallery-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.5) 0%, transparent 60%);
+    opacity: 0;
+    transition: opacity 0.4s;
+    display: flex; align-items: flex-end;
+    padding: 1.5rem;
+  }
+  .gallery-item:hover .gallery-overlay { opacity: 1; }
+  .gallery-overlay span {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.9);
+    font-style: italic;
+    letter-spacing: 0.05em;
+  }
+
+  /* ── QUOTE BANNER ── */
+  .quote-banner {
+    background: var(--gold);
+    padding: 4rem 2rem;
+    text-align: center;
+  }
+  .quote-banner blockquote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    font-weight: 300;
+    font-style: italic;
+    color: var(--black);
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.4;
+  }
+  .quote-banner cite {
+    display: block;
+    margin-top: 1rem;
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    font-style: normal;
+    color: rgba(14,13,11,0.6);
+  }
+
+  /* ── PROCESS ── */
+  .process { background: var(--warm-white); }
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 0;
+    position: relative;
+    margin-top: 3rem;
+  }
+  .process-steps::before {
+    content: '';
+    position: absolute;
+    top: 2rem; left: 12.5%; right: 12.5%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--gold), var(--gold), transparent);
+    opacity: 0.3;
+  }
+  .process-step { text-align: center; padding: 0 1.5rem; }
+  .step-num {
+    width: 4rem; height: 4rem;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 1.5rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 300;
+    color: var(--gold);
+    background: var(--warm-white);
+    position: relative; z-index: 1;
+  }
+  .process-step h4 {
+    font-family: 'Cinzel', serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--black);
+    margin-bottom: 0.75rem;
+  }
+  .process-step p {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+
+  /* ── REVIEWS ── */
+  .reviews { background: var(--black); padding: 7rem 2rem; }
+  .reviews .section-title { color: #fff; }
+  .reviews .section-label { color: var(--gold); }
+  .reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1.5rem;
+    margin-top: 1rem;
+  }
+  .review-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(184,146,42,0.2);
+    padding: 2rem;
+    position: relative;
+  }
+  .review-stars {
+    color: var(--gold);
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    margin-bottom: 1rem;
+  }
+  .review-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    font-style: italic;
+    font-weight: 300;
+    color: rgba(255,255,255,0.8);
+    line-height: 1.75;
+    margin-bottom: 1.5rem;
+  }
+  .review-author {
+    display: flex; align-items: center; gap: 0.8rem;
+  }
+  .review-avatar {
+    width: 38px; height: 38px;
+    border-radius: 50%;
+    background: var(--gold);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cinzel', serif;
+    font-size: 0.75rem;
+    color: var(--black);
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+  .review-name {
+    font-family: 'Cinzel', serif;
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    color: #fff;
+  }
+  .review-location {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    margin-top: 0.15rem;
+  }
+  .review-quote-mark {
+    position: absolute; top: 1.5rem; right: 1.5rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4rem;
+    line-height: 1;
+    color: var(--gold);
+    opacity: 0.2;
+  }
+
+  /* ── ITALIAN HERITAGE ── */
+  .heritage {
+    background: var(--cream);
+    padding: 7rem 2rem;
+  }
+  .heritage-inner {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: center;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  .heritage-text .section-label { text-align: left; }
+  .heritage-text .section-title { text-align: left; }
+  .heritage-text p {
+    font-size: 1rem;
+    line-height: 1.9;
+    color: #555;
+    font-weight: 300;
+    margin-bottom: 1.2rem;
+  }
+  .heritage-flag-bar {
+    display: flex; height: 6px;
+    margin: 2rem 0;
+    border-radius: 3px;
+    overflow: hidden;
+    width: 120px;
+  }
+  .heritage-flag-bar span { flex: 1; }
+  .heritage-img-collage {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 200px 200px;
+    gap: 1rem;
+  }
+  .heritage-img-collage img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .heritage-img-collage .span-full {
+    grid-column: span 2;
+  }
+
+  /* ── CONTACT ── */
+  .contact { background: var(--dark); padding: 7rem 2rem; }
+  .contact .section-title { color: #fff; }
+  .contact-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+  .contact-info h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: #fff;
+    margin-bottom: 0.5rem;
+  }
+  .contact-info .gold-rule { width: 60px; height: 1px; background: var(--gold); margin: 1.2rem 0; }
+  .contact-item {
+    display: flex; align-items: flex-start;
+    gap: 1rem; margin-bottom: 1.5rem;
+  }
+  .contact-icon {
+    width: 38px; height: 38px;
+    border: 1px solid rgba(184,146,42,0.4);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold);
+    font-size: 0.9rem;
+    flex-shrink: 0;
+  }
+  .contact-item-text label {
+    display: block;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.25rem;
+  }
+  .contact-item-text p, .contact-item-text a {
+    font-size: 0.95rem;
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    font-weight: 300;
+  }
+  .contact-item-text a:hover { color: var(--gold); }
+  .contact-form-wrap {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(184,146,42,0.15);
+    padding: 2.5rem;
+  }
+  .form-group { margin-bottom: 1.2rem; }
+  .form-group label {
+    display: block;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 0.5rem;
+  }
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    width: 100%;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(184,146,42,0.2);
+    color: #fff;
+    padding: 0.85rem 1rem;
+    font-family: 'Lato', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 300;
+    outline: none;
+    transition: border-color 0.3s;
+    -webkit-appearance: none;
+  }
+  .form-group input:focus,
+  .form-group textarea:focus,
+  .form-group select:focus { border-color: var(--gold); }
+  .form-group textarea { height: 120px; resize: vertical; }
+  .form-group select option { background: var(--dark); }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .btn-submit {
+    width: 100%;
+    background: var(--gold);
+    color: var(--black);
+    border: none;
+    padding: 1rem;
+    font-family: 'Cinzel', serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 0.5rem;
+  }
+  .btn-submit:hover { background: var(--gold-light); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--black);
+    border-top: 1px solid rgba(184,146,42,0.2);
+    padding: 3rem 2rem;
+    text-align: center;
+  }
+  .footer-logo {
+    font-family: 'Cinzel', serif;
+    font-size: 1.1rem;
+    color: var(--gold);
+    letter-spacing: 0.2em;
+    margin-bottom: 0.8rem;
+  }
+  .footer-tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.95rem;
+    font-style: italic;
+    color: rgba(255,255,255,0.35);
+    letter-spacing: 0.1em;
+    margin-bottom: 1.5rem;
+  }
+  .footer-links { display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2rem; }
+  .footer-links a {
+    color: rgba(255,255,255,0.4);
+    text-decoration: none;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    transition: color 0.3s;
+  }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-copy {
+    font-size: 0.7rem;
+    color: rgba(255,255,255,0.2);
+    letter-spacing: 0.05em;
+  }
+  .footer-social {
+    display: flex; gap: 1.2rem; justify-content: center; margin-bottom: 1.5rem;
+  }
+  .footer-social a {
+    width: 36px; height: 36px;
+    border: 1px solid rgba(184,146,42,0.3);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold);
+    text-decoration: none;
+    font-size: 0.75rem;
+    transition: all 0.3s;
+  }
+  .footer-social a:hover { background: var(--gold); color: var(--black); }
+
+  /* ── FLOATING CTA ── */
+  .floating-call {
+    position: fixed; bottom: 2rem; right: 2rem;
+    background: var(--gold);
+    color: var(--black);
+    text-decoration: none;
+    padding: 0.9rem 1.6rem;
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    z-index: 99;
+    box-shadow: 0 8px 30px rgba(184,146,42,0.4);
+    transition: all 0.3s;
+    display: flex; align-items: center; gap: 0.5rem;
+  }
+  .floating-call:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(184,146,42,0.5); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { display: none; }
+    .about-grid, .heritage-inner, .contact-inner { grid-template-columns: 1fr; gap: 3rem; }
+    .services-grid { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; }
+    .gallery-item.wide { grid-column: span 1; }
+    .gallery-item.tall { grid-row: span 1; }
+    .process-steps { grid-template-columns: 1fr 1fr; }
+    .process-steps::before { display: none; }
+    .reviews-grid { grid-template-columns: 1fr; }
+    .about-stat-row { grid-template-columns: repeat(3,1fr); }
+    .heritage-img-collage { grid-template-columns: 1fr; grid-template-rows: auto; }
+    .heritage-img-collage .span-full { grid-column: span 1; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo"><img src="images/logo.png" alt="PC Tile & Marble" style="height:44px;width:auto;object-fit:contain;vertical-align:middle;"></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="tel:5163530057" class="nav-cta">Call Now</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <img src="images/logo.png" alt="PC Tile & Marble Logo" style="width:220px;height:220px;object-fit:contain;margin-bottom:2rem;filter:drop-shadow(0 4px 24px rgba(184,146,42,0.25));">
+    <div class="hero-tag">Long Island, New York</div>
+    <h1>PC Tile &amp; <span>Marble</span></h1>
+    <div class="hero-divider">
+      <div class="hero-divider-line"></div>
+      <div class="hero-divider-diamond"></div>
+      <div class="hero-divider-line"></div>
+    </div>
+    <p class="hero-sub">Italian Quality. Timeless Beauty.</p>
+    <div class="italian-flag">
+      <span class="flag-green"></span>
+      <span class="flag-white"></span>
+      <span class="flag-red"></span>
+    </div>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary">Request a Quote</a>
+      <a href="#gallery" class="btn-outline">View Our Work</a>
+    </div>
+  </div>
+  <div class="hero-scroll">Scroll</div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid" style="grid-template-columns:1fr;max-width:800px;margin:0 auto;">
+      <div class="about-text">
+        <span class="section-label" style="text-align:center;display:block;">Our Story</span>
+        <h2 class="section-title" style="text-align:center;">Craftsmanship Rooted in<br><em>Italian Tradition</em></h2>
+        <div class="section-divider" style="justify-content:center;margin-bottom:2rem;">
+          <div class="section-divider-line"></div>
+          <div class="section-divider-diamond"></div>
+          <div class="section-divider-line"></div>
+        </div>
+        <p>Founded by Pino Condoleo, PC Tile &amp; Marble brings the precision, passion, and perfection of Old World Italian craftsmanship to the homes of Long Island. Every project is a reflection of Pino's dedication to quality — treating each tile as a work of art and each installation as a lasting legacy.</p>
+        <p>We specialize in premium tile and marble installations for kitchens, bathrooms, floors, walls, showers, and backsplashes. Whether you envision sweeping Carrara marble floors or a hand-laid mosaic backsplash, we bring your vision to life with flawless execution.</p>
+        <p>Built to last. Designed to impress. That is the PC promise.</p>
+        <div class="about-stat-row">
+          <div class="about-stat">
+            <div class="about-stat-num">1,000+</div>
+            <div class="about-stat-label">Projects Completed</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat-num">25+</div>
+            <div class="about-stat-label">Years Experience</div>
+          </div>
+          <div class="about-stat">
+            <div class="about-stat-num">100%</div>
+            <div class="about-stat-label">Client Satisfaction</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">What We Do</span>
+      <h2 class="section-title">Premium Tile &amp; Marble<br><em>Installation Services</em></h2>
+      <div class="section-divider">
+        <div class="section-divider-line"></div>
+        <div class="section-divider-diamond"></div>
+        <div class="section-divider-line"></div>
+      </div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <span class="service-icon">🛁</span>
+        <h3>Bathrooms</h3>
+        <p>Transform your bathroom into a private sanctuary with Italian-inspired tile and marble surfaces that exude elegance.</p>
+        <ul>
+          <li>Walk-in shower surrounds</li>
+          <li>Freestanding tub platforms</li>
+          <li>Floor-to-ceiling tile walls</li>
+          <li>Niche &amp; shelf detailing</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">🍳</span>
+        <h3>Kitchens</h3>
+        <p>Elevate your kitchen with stunning backsplashes and countertops that blend artistry with everyday functionality.</p>
+        <ul>
+          <li>Backsplash installation</li>
+          <li>Marble countertops</li>
+          <li>Island surrounds</li>
+          <li>Decorative accents</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <span class="service-icon">🏛️</span>
+        <h3>Floors &amp; Walls</h3>
+        <p>From grand entryways to living areas, our tile and marble flooring installations create a lasting first impression.</p>
+        <ul>
+          <li>Large-format tile installation</li>
+          <li>Marble &amp; natural stone floors</li>
+          <li>Feature walls</li>
+          <li>Herringbone &amp; custom patterns</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Our Portfolio</span>
+      <h2 class="section-title">Work That Speaks<br><em>For Itself</em></h2>
+      <div class="section-divider">
+        <div class="section-divider-line"></div>
+        <div class="section-divider-diamond"></div>
+        <div class="section-divider-line"></div>
+      </div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item wide">
+        <img src="images/IMG_7261.jpg" alt="Kitchen & Granite Island">
+        <div class="gallery-overlay"><span>Kitchen & Granite Island</span></div>
+      </div>
+      <div class="gallery-item tall">
+        <img src="images/IMG_7265.jpg" alt="Marble Staircase & Entry Floor">
+        <div class="gallery-overlay"><span>Marble Staircase & Entry Floor</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/IMG_6410.jpg" alt="Custom Marble Kitchen Backsplash">
+        <div class="gallery-overlay"><span>Custom Marble Kitchen Backsplash</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/IMG_6412.jpg" alt="White Kitchen with Stone Backsplash">
+        <div class="gallery-overlay"><span>White Kitchen with Stone Backsplash</span></div>
+      </div>
+      <div class="gallery-item wide">
+        <img src="images/IMG_7140.jpg" alt="Full Kitchen Marble Renovation">
+        <div class="gallery-overlay"><span>Full Kitchen Marble Renovation</span></div>
+      </div>
+      <div class="gallery-item tall">
+        <img src="images/FullSizeRender.jpg" alt="Marble Bathroom with Mosaic Floor">
+        <div class="gallery-overlay"><span>Marble Bathroom with Mosaic Floor</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/IMG_5942.jpg" alt="Custom Shower with Built-In Niche">
+        <div class="gallery-overlay"><span>Custom Shower with Built-In Niche</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/IMG_7262.jpg" alt="Granite Countertops & Backsplash">
+        <div class="gallery-overlay"><span>Granite Countertops & Backsplash</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/IMG_7263.jpg" alt="Marble Dining Table & Stone Floor">
+        <div class="gallery-overlay"><span>Marble Dining Table & Stone Floor</span></div>
+      </div>
+      <div class="gallery-item wide">
+        <img src="images/IMG_7259_new.jpg" alt="Travertine Pool Deck">
+        <div class="gallery-overlay"><span>Travertine Pool Deck</span></div>
+      </div>
+      <div class="gallery-item tall">
+        <img src="images/IMG_6088_new.jpg" alt="Large Format Shower with Hex Floor">
+        <div class="gallery-overlay"><span>Large Format Shower with Hex Floor</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/FullSizeRender_new.jpg" alt="Quartz Countertop & Onyx Feature Wall">
+        <div class="gallery-overlay"><span>Quartz Countertop & Onyx Feature Wall</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE BANNER -->
+<div class="quote-banner">
+  <blockquote>
+    "Every tile is placed with purpose. Every seam is sealed with pride.<br>This is the PC standard."
+    <cite>— Pino Condoleo, Founder</cite>
+  </blockquote>
+</div>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">How We Work</span>
+      <h2 class="section-title">Our <em>Process</em></h2>
+      <div class="section-divider">
+        <div class="section-divider-line"></div>
+        <div class="section-divider-diamond"></div>
+        <div class="section-divider-line"></div>
+      </div>
+    </div>
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-num">01</div>
+        <h4>Consultation</h4>
+        <p>We meet with you to understand your vision, space, and goals. Every detail matters from day one.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">02</div>
+        <h4>Design &amp; Selection</h4>
+        <p>We guide you through material selection — from Italian marble to porcelain — to match your style.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">03</div>
+        <h4>Precision Install</h4>
+        <p>Our skilled craftsmen execute the installation with meticulous attention to every cut and alignment.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">04</div>
+        <h4>Final Reveal</h4>
+        <p>We walk through the finished space with you, ensuring every detail exceeds your expectations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Client Testimonials</span>
+      <h2 class="section-title">What Our Clients<br><em>Are Saying</em></h2>
+      <div class="section-divider">
+        <div class="section-divider-line"></div>
+        <div class="section-divider-diamond"></div>
+        <div class="section-divider-line"></div>
+      </div>
+    </div>
+    <div class="reviews-grid">
+
+      <div class="review-card">
+        <div class="review-quote-mark">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Pino completely transformed our master bathroom. The marble work is absolutely stunning — people walk in and can't believe it's our home. His attention to detail is unmatched, every single tile is perfect. We've already booked him for our kitchen.</p>
+        <div class="review-author">
+          <div class="review-avatar">MA</div>
+          <div>
+            <div class="review-name">Maria A.</div>
+            <div class="review-location">Garden City, NY</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-quote-mark">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">We hired Pino for a full bathroom renovation and a herringbone marble entry floor. The craftsmanship is extraordinary. He took the time to explain every step and made sure we were thrilled before he left. This is what Italian quality truly looks like.</p>
+        <div class="review-author">
+          <div class="review-avatar">JR</div>
+          <div>
+            <div class="review-name">James R.</div>
+            <div class="review-location">Manhasset, NY</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card">
+        <div class="review-quote-mark">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">I cannot say enough good things about PC Tile &amp; Marble. Pino is professional, reliable, and a true artist with tile. Our walk-in shower looks like something straight out of a five-star hotel. Absolutely worth every penny.</p>
+        <div class="review-author">
+          <div class="review-avatar">SK</div>
+          <div>
+            <div class="review-name">Stephanie K.</div>
+            <div class="review-location">Syosset, NY</div>
+          </div>
+        </div>
+      </div>
+
+
+
+      <div class="review-card">
+        <div class="review-quote-mark">"</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">From the consultation to the final reveal, working with PC Tile &amp; Marble was a pleasure. Pino listened to exactly what we wanted and delivered beyond our expectations. The large-format marble floors in our living area are breathtaking.</p>
+        <div class="review-author">
+          <div class="review-avatar">LD</div>
+          <div>
+            <div class="review-name">Laura D.</div>
+            <div class="review-location">Woodbury, NY</div>
+          </div>
+        </div>
+      </div>
+
+
+
+    </div>
+  </div>
+</section>
+
+<!-- HERITAGE -->
+<section class="heritage" id="heritage">
+  <div class="container">
+    <div class="heritage-inner">
+      <div class="heritage-text">
+        <span class="section-label">Italian Heritage</span>
+        <h2 class="section-title">The Finest Materials,<br><em>The Old World Way</em></h2>
+        <div class="heritage-flag-bar">
+          <span class="flag-green"></span>
+          <span class="flag-white"></span>
+          <span class="flag-red"></span>
+        </div>
+        <p>At PC Tile &amp; Marble, our Italian roots are not just a marketing tagline — they are the foundation of everything we do. From the way we select materials to how we approach a layout, the Italian philosophy of <em>bella figura</em> — making a beautiful impression — guides our work.</p>
+        <p>We source premium Italian marble, porcelain, and natural stone that meets the exacting standards Pino grew up with. Every slab is chosen for its veining, density, and character. Every tile is set with the patience and skill that only a lifetime of dedication can produce.</p>
+        <p>Serving all of Long Island, New York — from Nassau County to Suffolk County — we bring the beauty of Italy directly to your home.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Get In Touch</span>
+      <h2 class="section-title" style="color:#fff;">Ready to Transform<br><em>Your Space?</em></h2>
+      <div class="section-divider">
+        <div class="section-divider-line"></div>
+        <div class="section-divider-diamond"></div>
+        <div class="section-divider-line"></div>
+      </div>
+    </div>
+    <div class="contact-inner">
+      <div class="contact-info">
+        <h3>Pino Condoleo</h3>
+        <p style="color:var(--gold);font-size:0.75rem;letter-spacing:0.15em;font-family:'Cinzel',serif;">OWNER &amp; MASTER INSTALLER</p>
+        <div class="gold-rule"></div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div class="contact-item-text">
+            <label>Phone</label>
+            <a href="tel:5163530057">516.353.0057</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div class="contact-item-text">
+            <label>Service Area</label>
+            <p>Long Island, New York<br><span style="font-size:0.8rem;color:var(--text-muted);">Nassau &amp; Suffolk Counties</span></p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📷</div>
+          <div class="contact-item-text">
+            <label>Instagram</label>
+            <a href="https://instagram.com/pctileandmarble" target="_blank">@pctileandmarble</a>
+          </div>
+        </div>
+        <div style="margin-top:2rem;padding:1.5rem;border:1px solid rgba(184,146,42,0.2);background:rgba(184,146,42,0.05);">
+          <p style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-style:italic;color:rgba(255,255,255,0.7);line-height:1.6;">"Precision. Passion. Perfection.<br>That is not just our motto —<br>it is our guarantee."</p>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <p style="font-family:'Cinzel',serif;font-size:0.8rem;letter-spacing:0.15em;color:var(--gold);margin-bottom:1.5rem;text-transform:uppercase;">Request a Free Quote</p>
+        <form action="https://formspree.io/f/mykvpjwp" method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" name="first_name" placeholder="John" required>
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" name="last_name" placeholder="Smith" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" name="phone" placeholder="(516) 555-0000" required>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" name="email" placeholder="john@email.com" required>
+        </div>
+        <div class="form-group">
+          <label>Project Type</label>
+          <select name="project_type" required>
+            <option value="">Select a service...</option>
+            <option>Bathroom Renovation</option>
+            <option>Kitchen Backsplash</option>
+            <option>Flooring</option>
+            <option>Shower Installation</option>
+            <option>Feature Wall</option>
+            <option>Full Home Renovation</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Tell Us About Your Project</label>
+          <textarea name="message" placeholder="Describe your vision, timeline, and any details you'd like to share..."></textarea>
+        </div>
+        <button class="btn-submit" type="submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo"><img src="images/logo.png" alt="PC Tile & Marble" style="height:80px;width:auto;object-fit:contain;"></div>
+  <p class="footer-tagline">Italian Quality. Timeless Beauty. Built to Last.</p>
+  <div class="footer-social">
+    <a href="https://instagram.com/pctileandmarble" target="_blank" title="Instagram">IG</a>
+    <a href="tel:5163530057" title="Call Us">☎</a>
+  </div>
+  <div class="footer-links">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <p class="footer-copy">© 2025 PC Tile &amp; Marble. All rights reserved. Long Island, New York.</p>
+</footer>
+
+<!-- FLOATING CALL BUTTON -->
+<a href="tel:5163530057" class="floating-call">
+  ☎ 516.353.0057
+</a>
+
+<script>
+  // Smooth fade-in on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.style.opacity = '1';
+        e.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.service-card, .review-card, .process-step, .gallery-item').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+    observer.observe(el);
+  });
+
+
+</script>
+</body>
+</html>
